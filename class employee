@@ -1,0 +1,26 @@
+class Person2 {
+    String name;
+    int age;
+
+    Person2(String name, int age) {
+        this.name = name;
+        this.age = age;
+    }
+}
+
+class Employee extends Person2 {
+    int employeeID;
+    double salary;
+
+    Employee(String name, int age, int employeeID, double salary) {
+        super(name, age);
+        this.employeeID = employeeID;
+        this.salary = salary;
+    }
+
+    void displayEmployee() {
+        System.out.println("Name: " + name + ", Age: " + age +
+                           ", Employee ID: " + employeeID +
+                           ", Salary: " + salary);
+    }
+}

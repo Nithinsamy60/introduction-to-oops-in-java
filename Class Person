@@ -1,0 +1,21 @@
+class Person {
+    String name;
+    int age;
+
+    // Constructor with name only (default age 18)
+    Person(String name) {
+        this.name = name;
+        this.age = 18;
+    }
+
+    // Constructor with name and age
+    Person(String name, int age) {
+        this.name = name;
+        this.age = age;
+    }
+
+    // Method to display person info
+    void display() {
+        System.out.println("Name: " + name + ", Age: " + age);
+    }
+}
